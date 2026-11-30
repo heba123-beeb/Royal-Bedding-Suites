@@ -162,12 +162,12 @@
     {
         "path": "feed.json",
         "type": "file",
-        "md5": "72550665604b8a177ecf41f684528f05"
+        "md5": "c502e94ed72826015da95b7bd2f548bd"
     },
     {
         "path": "feed.xml",
         "type": "file",
-        "md5": "b2d3544a7a09d597733c8d276b0f9e3e"
+        "md5": "6d6d67a1ca5be19e72cb6374339158af"
     },
     {
         "path": "how-to-add-elegance-and-functionality-to-your-bedroom-with-stylish-furniture.html",
@@ -1587,7 +1587,7 @@
     {
         "path": "modern-bedroom-design-with-stylish-and-functional-bedside-furniture.html",
         "type": "file",
-        "md5": "0863c84d154105b1523294bf8ebf00c3"
+        "md5": "998f08f6766ae360786434d6778ba93a"
     },
     {
         "path": "page",
@@ -1617,7 +1617,7 @@
     {
         "path": "sitemap.xml",
         "type": "file",
-        "md5": "53843787342f220c43ff6110fbda5e64"
+        "md5": "ecf4aeb8f700ee7901a0017d2c893a8f"
     },
     {
         "path": "sitemap.xsl",
