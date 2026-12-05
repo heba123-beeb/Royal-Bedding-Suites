@@ -92,7 +92,7 @@
     {
         "path": "/authors/shelia-s-khan/index.html",
         "type": "file",
-        "md5": "77be3c297ae21a82061f9313967d7558"
+        "md5": "94bf3c1d63edbb88cc32fdaf90fcba5d"
     },
     {
         "path": "authors/shelia-s-khan/page",
@@ -107,17 +107,27 @@
     {
         "path": "/authors/shelia-s-khan/page/2/index.html",
         "type": "file",
-        "md5": "9112d51096c072968afe7a9b5bee08db"
+        "md5": "dc70a206060eeaf386abeb476ed0ffa1"
+    },
+    {
+        "path": "authors/shelia-s-khan/page/3",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/shelia-s-khan/page/3/index.html",
+        "type": "file",
+        "md5": "fde3274499b6b9d7b84cb7c18f4eca7f"
     },
     {
         "path": "choosing-natural-wood-furniture-for-a-comfortable-and-stylish-bedroom.html",
         "type": "file",
-        "md5": "b7ee0a9c2671953fe44739862cdd823f"
+        "md5": "b15ca385ad765847839005035ab201a3"
     },
     {
         "path": "choosing-the-perfect-queen-bed-frame-for-a-comfortable-and-stylish-bedroom.html",
         "type": "file",
-        "md5": "7c635b07a6ebe9910419deea4bb5698c"
+        "md5": "d5bac6c31d42e21eb16a82f6d777e23e"
     },
     {
         "path": "contact-us.html",
@@ -127,52 +137,62 @@
     {
         "path": "creating-a-beautiful-and-functional-master-bedroom-retreat.html",
         "type": "file",
-        "md5": "a918e8bdfb7a0256aa5f56acc833c90c"
+        "md5": "0c002af0a5a4054387825020c5010386"
     },
     {
         "path": "creating-a-luxurious-bedroom-with-elegant-furniture-and-comfortable-design.html",
         "type": "file",
-        "md5": "519883b8f288955a6ee354582d407be0"
+        "md5": "4cd3d84da544af7930d0d9521e8a92d8"
     },
     {
         "path": "creating-a-luxurious-bedroom-with-elegant-upholstered-headboards.html",
         "type": "file",
-        "md5": "1ab56ad3db04675c9999b58df7bed90a"
+        "md5": "8bd721b08faa567579ed0f5161239f01"
     },
     {
         "path": "creating-a-timeless-and-elegant-bedroom-with-beautiful-wooden-furniture.html",
         "type": "file",
-        "md5": "23cbccfa7ba4d7e2f2721c732496b41e"
+        "md5": "1b65aa4152e2a81e807b0f8720ca1e49"
     },
     {
         "path": "creating-an-organized-and-stylish-bedroom-with-functional-storage-furniture.html",
         "type": "file",
-        "md5": "6bfba6ad7767f4f38e9e1304994fc6e2"
+        "md5": "b5802b54f240426046f2af63e90477d2"
     },
     {
         "path": "creating-an-organized-and-stylish-bedroom-with-practical-storage-furniture.html",
         "type": "file",
-        "md5": "15f77909f5b870e7328b4744658ceed3"
+        "md5": "cdef4069f3fb4380270cb6cc8f2fcf2a"
     },
     {
         "path": "elegant-bedroom-decorating-ideas-for-a-luxurious-and-comfortable-space.html",
         "type": "file",
-        "md5": "77210bc83016d1e4970fc9fec0a539aa"
+        "md5": "50a30102c873d9028bbf7ee50efd23b4"
     },
     {
         "path": "feed.json",
         "type": "file",
-        "md5": "c502e94ed72826015da95b7bd2f548bd"
+        "md5": "137bafcccdecfb51c65e4a2fbc036cd1"
     },
     {
         "path": "feed.xml",
         "type": "file",
-        "md5": "6d6d67a1ca5be19e72cb6374339158af"
+        "md5": "540632890120593b78ab1688337e3351"
     },
     {
         "path": "how-to-add-elegance-and-functionality-to-your-bedroom-with-stylish-furniture.html",
         "type": "file",
-        "md5": "5f92111782be062ccdc2974a7f310d10"
+        "md5": "0de5880ff0bd2a284517ff63c4dc73b2"
+    },
+    {
+        "path": "how-to-choose-durable-wooden-bed-frames-for-a-comfortable-and-stylish-bedroom.html",
+        "type": "file",
+        "md5": "d5f1ba10a0062a1c1349a5e688b7ba73"
+    },
+    {
+        "path": "how-to-choose-modern-wall-mounted-nightstands-for-a-stylish-and-organized-bedroom.html",
+        "type": "file",
+        "md5": "0fdaac11be1fdcc59c7ae83facaf08a2"
     },
     {
         "path": "how-to-choose-the-perfect-bed-frame-for-a-stylish-and-comfortable-bedroom.html",
@@ -182,17 +202,27 @@
     {
         "path": "how-to-create-a-beautiful-and-coordinated-bedroom-with-the-right-furniture.html",
         "type": "file",
-        "md5": "e22a4d3f1f508aa411d4bcecb324bb69"
+        "md5": "c7aad3b266793eb77d1a09b27e74f17d"
+    },
+    {
+        "path": "how-to-create-a-beautiful-and-functional-master-bedroom-with-coordinated-furniture.html",
+        "type": "file",
+        "md5": "80664c685b84c21a4ccb17152214f357"
     },
     {
         "path": "how-to-create-a-luxurious-and-comfortable-bedroom-with-the-right-bed-design.html",
         "type": "file",
-        "md5": "e22936c91110736a39569a20cda2edae"
+        "md5": "cbd776b20710fa9f41cb2bdb5322b3ad"
+    },
+    {
+        "path": "how-to-use-upholstered-vertical-panels-to-create-an-elegant-and-modern-interior.html",
+        "type": "file",
+        "md5": "499b833e7e2413b1213d77e98c0e1e89"
     },
     {
         "path": "index.html",
         "type": "file",
-        "md5": "930edf767a56019d426baf4631f5a5be"
+        "md5": "0972f7c2d809f923bf746e3e742abc31"
     },
     {
         "path": "media",
@@ -1080,6 +1110,306 @@
         "md5": "aa0af54300e6a10d10436f34afc46ea4"
     },
     {
+        "path": "media/posts/23",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/23/images-25-2.jpg",
+        "type": "file",
+        "md5": "9a81f95780d9755d0eb77db542f3b0f0"
+    },
+    {
+        "path": "/media/posts/23/images-25.jpg",
+        "type": "file",
+        "md5": "9a81f95780d9755d0eb77db542f3b0f0"
+    },
+    {
+        "path": "media/posts/23/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/23/responsive/images-25-2-lg.jpg",
+        "type": "file",
+        "md5": "651ad78de72b35f5a890543385549eaa"
+    },
+    {
+        "path": "/media/posts/23/responsive/images-25-2-md.jpg",
+        "type": "file",
+        "md5": "651ad78de72b35f5a890543385549eaa"
+    },
+    {
+        "path": "/media/posts/23/responsive/images-25-2-sm.jpg",
+        "type": "file",
+        "md5": "b3b8c2e14767ad553625a69172f1a4f1"
+    },
+    {
+        "path": "/media/posts/23/responsive/images-25-2-xs.jpg",
+        "type": "file",
+        "md5": "6feb59c5e818582f69a740b3e9986ffd"
+    },
+    {
+        "path": "/media/posts/23/responsive/images-25-2xl.jpg",
+        "type": "file",
+        "md5": "651ad78de72b35f5a890543385549eaa"
+    },
+    {
+        "path": "/media/posts/23/responsive/images-25-lg.jpg",
+        "type": "file",
+        "md5": "651ad78de72b35f5a890543385549eaa"
+    },
+    {
+        "path": "/media/posts/23/responsive/images-25-md.jpg",
+        "type": "file",
+        "md5": "651ad78de72b35f5a890543385549eaa"
+    },
+    {
+        "path": "/media/posts/23/responsive/images-25-sm.jpg",
+        "type": "file",
+        "md5": "b3b8c2e14767ad553625a69172f1a4f1"
+    },
+    {
+        "path": "/media/posts/23/responsive/images-25-sm2.jpg",
+        "type": "file",
+        "md5": "1ab8618d0236eb604ecdd27e301eaa39"
+    },
+    {
+        "path": "/media/posts/23/responsive/images-25-xl.jpg",
+        "type": "file",
+        "md5": "651ad78de72b35f5a890543385549eaa"
+    },
+    {
+        "path": "/media/posts/23/responsive/images-25-xs.jpg",
+        "type": "file",
+        "md5": "6feb59c5e818582f69a740b3e9986ffd"
+    },
+    {
+        "path": "media/posts/24",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/24/images-27.jpg",
+        "type": "file",
+        "md5": "dfc17ae38eb799972fabb854cee103b7"
+    },
+    {
+        "path": "/media/posts/24/images-28.jpg",
+        "type": "file",
+        "md5": "0e9cbcb08b9e60351fc055cd62c58694"
+    },
+    {
+        "path": "media/posts/24/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/24/responsive/images-27-lg.jpg",
+        "type": "file",
+        "md5": "346b2734888237b29683a27edba62b2d"
+    },
+    {
+        "path": "/media/posts/24/responsive/images-27-md.jpg",
+        "type": "file",
+        "md5": "346b2734888237b29683a27edba62b2d"
+    },
+    {
+        "path": "/media/posts/24/responsive/images-27-sm.jpg",
+        "type": "file",
+        "md5": "346b2734888237b29683a27edba62b2d"
+    },
+    {
+        "path": "/media/posts/24/responsive/images-27-xs.jpg",
+        "type": "file",
+        "md5": "346b2734888237b29683a27edba62b2d"
+    },
+    {
+        "path": "/media/posts/24/responsive/images-28-2xl.jpg",
+        "type": "file",
+        "md5": "5784a0112f1928b194d8f8cb3019b9dc"
+    },
+    {
+        "path": "/media/posts/24/responsive/images-28-lg.jpg",
+        "type": "file",
+        "md5": "5784a0112f1928b194d8f8cb3019b9dc"
+    },
+    {
+        "path": "/media/posts/24/responsive/images-28-md.jpg",
+        "type": "file",
+        "md5": "5784a0112f1928b194d8f8cb3019b9dc"
+    },
+    {
+        "path": "/media/posts/24/responsive/images-28-sm.jpg",
+        "type": "file",
+        "md5": "5784a0112f1928b194d8f8cb3019b9dc"
+    },
+    {
+        "path": "/media/posts/24/responsive/images-28-sm2.jpg",
+        "type": "file",
+        "md5": "92a49d0684e0ec048ba8b9b82ee22e4e"
+    },
+    {
+        "path": "/media/posts/24/responsive/images-28-xl.jpg",
+        "type": "file",
+        "md5": "5784a0112f1928b194d8f8cb3019b9dc"
+    },
+    {
+        "path": "/media/posts/24/responsive/images-28-xs.jpg",
+        "type": "file",
+        "md5": "03e0b3b7947a0da8b8d68cf8f71a3abb"
+    },
+    {
+        "path": "media/posts/25",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/25/images-29.jpg",
+        "type": "file",
+        "md5": "6396e660bc8e8e7dfa80821d0ece9777"
+    },
+    {
+        "path": "/media/posts/25/images-30.jpg",
+        "type": "file",
+        "md5": "a6454f33cc1c88dc52c91d6a09c41aad"
+    },
+    {
+        "path": "media/posts/25/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/25/responsive/images-29-2xl.jpg",
+        "type": "file",
+        "md5": "09d48bfdc34a781f27125c67e1685821"
+    },
+    {
+        "path": "/media/posts/25/responsive/images-29-lg.jpg",
+        "type": "file",
+        "md5": "09d48bfdc34a781f27125c67e1685821"
+    },
+    {
+        "path": "/media/posts/25/responsive/images-29-md.jpg",
+        "type": "file",
+        "md5": "09d48bfdc34a781f27125c67e1685821"
+    },
+    {
+        "path": "/media/posts/25/responsive/images-29-sm.jpg",
+        "type": "file",
+        "md5": "09d48bfdc34a781f27125c67e1685821"
+    },
+    {
+        "path": "/media/posts/25/responsive/images-29-sm2.jpg",
+        "type": "file",
+        "md5": "09d48bfdc34a781f27125c67e1685821"
+    },
+    {
+        "path": "/media/posts/25/responsive/images-29-xl.jpg",
+        "type": "file",
+        "md5": "09d48bfdc34a781f27125c67e1685821"
+    },
+    {
+        "path": "/media/posts/25/responsive/images-29-xs.jpg",
+        "type": "file",
+        "md5": "5a67160a10f84d21db9b06587a29559a"
+    },
+    {
+        "path": "/media/posts/25/responsive/images-30-lg.jpg",
+        "type": "file",
+        "md5": "ff195f4bee0b8d4c64e061b293b443c2"
+    },
+    {
+        "path": "/media/posts/25/responsive/images-30-md.jpg",
+        "type": "file",
+        "md5": "ff195f4bee0b8d4c64e061b293b443c2"
+    },
+    {
+        "path": "/media/posts/25/responsive/images-30-sm.jpg",
+        "type": "file",
+        "md5": "4c22ec6f156e5e9a1752560057c21c6b"
+    },
+    {
+        "path": "/media/posts/25/responsive/images-30-xs.jpg",
+        "type": "file",
+        "md5": "4ab8fbb7f36b620646a6795c98dc2009"
+    },
+    {
+        "path": "media/posts/26",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/26/images-31.jpg",
+        "type": "file",
+        "md5": "76697e830d917792e5118190fdfba958"
+    },
+    {
+        "path": "/media/posts/26/images-32.jpg",
+        "type": "file",
+        "md5": "82b2af48c7bfb66dfd3cebbf53cd445e"
+    },
+    {
+        "path": "media/posts/26/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/26/responsive/images-31-2xl.jpg",
+        "type": "file",
+        "md5": "6263ab64d1e6d59dac6f8e726776b60f"
+    },
+    {
+        "path": "/media/posts/26/responsive/images-31-lg.jpg",
+        "type": "file",
+        "md5": "6263ab64d1e6d59dac6f8e726776b60f"
+    },
+    {
+        "path": "/media/posts/26/responsive/images-31-md.jpg",
+        "type": "file",
+        "md5": "6263ab64d1e6d59dac6f8e726776b60f"
+    },
+    {
+        "path": "/media/posts/26/responsive/images-31-sm.jpg",
+        "type": "file",
+        "md5": "6263ab64d1e6d59dac6f8e726776b60f"
+    },
+    {
+        "path": "/media/posts/26/responsive/images-31-sm2.jpg",
+        "type": "file",
+        "md5": "83ae3a319a46421fb4b21dd67be4d9e9"
+    },
+    {
+        "path": "/media/posts/26/responsive/images-31-xl.jpg",
+        "type": "file",
+        "md5": "6263ab64d1e6d59dac6f8e726776b60f"
+    },
+    {
+        "path": "/media/posts/26/responsive/images-31-xs.jpg",
+        "type": "file",
+        "md5": "926a66d70b652cffed7f1e2ea5fde149"
+    },
+    {
+        "path": "/media/posts/26/responsive/images-32-lg.jpg",
+        "type": "file",
+        "md5": "c58fdd48c9af0fe904037bde90e4e4c3"
+    },
+    {
+        "path": "/media/posts/26/responsive/images-32-md.jpg",
+        "type": "file",
+        "md5": "c58fdd48c9af0fe904037bde90e4e4c3"
+    },
+    {
+        "path": "/media/posts/26/responsive/images-32-sm.jpg",
+        "type": "file",
+        "md5": "c58fdd48c9af0fe904037bde90e4e4c3"
+    },
+    {
+        "path": "/media/posts/26/responsive/images-32-xs.jpg",
+        "type": "file",
+        "md5": "a6bbaed4f97b7e1dac6328ecebf1a8aa"
+    },
+    {
         "path": "media/posts/4",
         "type": "directory",
         "md5": false
@@ -1577,17 +1907,17 @@
     {
         "path": "modern-bedroom-design-ideas-for-a-clean-and-sophisticated-interior.html",
         "type": "file",
-        "md5": "5ee379749c8543636d245a724284e2a4"
+        "md5": "ef365bb4874d881bd17a9c3f663b63da"
     },
     {
         "path": "modern-bedroom-design-ideas-for-a-sophisticated-and-comfortable-home.html",
         "type": "file",
-        "md5": "764028dd54b61cbc84cfe4044ed7b835"
+        "md5": "4239f3d477a54e2492dc62980181b4af"
     },
     {
         "path": "modern-bedroom-design-with-stylish-and-functional-bedside-furniture.html",
         "type": "file",
-        "md5": "998f08f6766ae360786434d6778ba93a"
+        "md5": "41e219e4ef1962999d7cd9cd86cda34b"
     },
     {
         "path": "page",
@@ -1602,7 +1932,17 @@
     {
         "path": "/page/2/index.html",
         "type": "file",
-        "md5": "b59ab6e53664ea5b436b2aa0727b69c7"
+        "md5": "abb7948b55ac10e1bd1cd5ccbb3150a6"
+    },
+    {
+        "path": "page/3",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/3/index.html",
+        "type": "file",
+        "md5": "9bef090c69ef4253e5243ef54141c03f"
     },
     {
         "path": "privacy-policy.html",
@@ -1617,7 +1957,7 @@
     {
         "path": "sitemap.xml",
         "type": "file",
-        "md5": "ecf4aeb8f700ee7901a0017d2c893a8f"
+        "md5": "4732f88f07dbe8950f698f961a820e4e"
     },
     {
         "path": "sitemap.xsl",
@@ -1632,7 +1972,7 @@
     {
         "path": "stylish-bedroom-furniture-ideas-for-a-comfortable-and-elegant-interior.html",
         "type": "file",
-        "md5": "94d0c56116cdd05ee741567e294c08c0"
+        "md5": "8e9bc17f8b08ba12aff7039b09f19d0f"
     },
     {
         "path": "tags",
@@ -1647,7 +1987,7 @@
     {
         "path": "/tags/complete-master-suite-packages/index.html",
         "type": "file",
-        "md5": "07dbac75fa4189b89e24c22d67e2f541"
+        "md5": "88abff57453a2ae41739e7aec3390203"
     },
     {
         "path": "tags/floating-bedside-tables",
@@ -1657,12 +1997,12 @@
     {
         "path": "/tags/floating-bedside-tables/index.html",
         "type": "file",
-        "md5": "a4db1fc8f08adca37cab6b88d2f8ca62"
+        "md5": "919f5374ad940bc1922f5e26f75f685b"
     },
     {
         "path": "/tags/index.html",
         "type": "file",
-        "md5": "52b4e5d51823f3ae9da5ac5262dda9a3"
+        "md5": "0cbbec3a8fef9aff95fcbefabf33cf27"
     },
     {
         "path": "tags/king-and-queen-bed-frames",
@@ -1672,7 +2012,7 @@
     {
         "path": "/tags/king-and-queen-bed-frames/index.html",
         "type": "file",
-        "md5": "27a9c27aab67af2cd620bd33b7d49f83"
+        "md5": "fbd478db50b67061c04190db62c5e424"
     },
     {
         "path": "tags/luxury-bedroom-sets",
@@ -1682,7 +2022,7 @@
     {
         "path": "/tags/luxury-bedroom-sets/index.html",
         "type": "file",
-        "md5": "9f03f315e01ed2a6e9f78ed8aa05579f"
+        "md5": "200ddb2ab0344fdc6d0951f491217853"
     },
     {
         "path": "tags/marble-top-nightstands",
@@ -1712,7 +2052,7 @@
     {
         "path": "/tags/nightstands-and-dressers/index.html",
         "type": "file",
-        "md5": "cf87f18eb01c8ec758fda7e863e4c491"
+        "md5": "90a6b3185b8ada5e91e244792a97412a"
     },
     {
         "path": "tags/premium-wood-bedroom-suites",
@@ -1742,7 +2082,7 @@
     {
         "path": "/tags/solid-wood-queen-frames/index.html",
         "type": "file",
-        "md5": "a7c8314e9994938f97c43ef9938e1b26"
+        "md5": "ae1120fee3c2c4bc82ffb44fc0e4e396"
     },
     {
         "path": "tags/tall-channel-tufted-panels",
@@ -1752,7 +2092,7 @@
     {
         "path": "/tags/tall-channel-tufted-panels/index.html",
         "type": "file",
-        "md5": "e5df7b674ced44d3b269e3ba5d51b507"
+        "md5": "687ab811652cea960949b836e2a375b9"
     },
     {
         "path": "tags/tufted-velvet-headboards",
@@ -1772,7 +2112,7 @@
     {
         "path": "/tags/upholstered-headboards/index.html",
         "type": "file",
-        "md5": "69ee2b3b028dd28ab65702ae1f396647"
+        "md5": "c3039c89393cea165d85f15502cba641"
     },
     {
         "path": "tags/upholstered-king-platforms",
@@ -1797,6 +2137,6 @@
     {
         "path": "transform-your-bedroom-into-a-luxurious-and-functional-personal-retreat.html",
         "type": "file",
-        "md5": "f2097e07cc3bdd45cd89790b070ba579"
+        "md5": "07a89c4e7de85246465d4d81f7d0cb0f"
     }
 ]
